@@ -411,7 +411,7 @@ export default function App() {
               Ucapan Anda akan tampil untuk semua tamu. Mohon gunakan kata-kata yang baik.
             </p>
           </form>
-         <div className="reveal bg-sage-800 text-cream rounded-3xl p-7 shadow-lg">
+          <div className="reveal bg-sage-800 text-cream rounded-3xl p-7 shadow-lg">
             <h3 className="font-serif2 text-xl">Wishes ({seedWishes.length})</h3>
             <div className="noscroll mt-4 space-y-3 max-h-[380px] overflow-y-auto pr-1">
               {seedWishes.map((w, i) => {
@@ -436,9 +436,6 @@ export default function App() {
                   </div>
                 );
               })}
-            </div>
-          </div>
-              ))}
             </div>
           </div>
         </div>
